@@ -123,9 +123,9 @@ curl -X POST "localhost:5050/order/monitor?user=arjun"
 [worker-1] 📧 emailed neha   about order 1850de (mouse)   partition 0 offset 0
 [worker-1] 📧 emailed arjun  about order 7397b4 (monitor)   partition 2 offset 0
 
-[analytics] 📊 +₹1999  keyboard total ₹1,999   {'keyboard': 1999}
-[analytics] 📊 +₹799   mouse    total ₹2,798   {'keyboard': 1999, 'mouse': 799}
-[analytics] 📊 +₹8999  monitor  total ₹11,797  {'keyboard': 1999, 'mouse': 799, 'monitor': 8999}
+[analytics] 📊 +$49   keyboard total $49   {'keyboard': 49}
+[analytics] 📊 +$19   mouse    total $68   {'keyboard': 49, 'mouse': 19}
+[analytics] 📊 +$199  monitor  total $267   {'keyboard': 49, 'mouse': 19, 'monitor': 199}
 ```
 
 **Read it like a detective:**

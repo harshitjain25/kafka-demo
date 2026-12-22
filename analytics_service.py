@@ -33,10 +33,10 @@ try:
         if msg is None or msg.error():
             continue
         order = json.loads(msg.value())
-        revenue[order["item"]] += order["amount_inr"]
+        revenue[order["item"]] += order["amount_usd"]
         total = sum(revenue.values())
-        print(f"[analytics] 📊 +₹{order['amount_inr']:<5} {order['item']:<8} "
-              f"total ₹{total:,}   {dict(revenue)}")
+        print(f"[analytics] 📊 +${order['amount_usd']:<4} {order['item']:<8} "
+              f"total ${total:,}   {dict(revenue)}")
 except KeyboardInterrupt:
     pass
 finally:

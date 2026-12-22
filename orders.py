@@ -14,7 +14,7 @@ from flask import Flask, jsonify, request
 
 from config import BOOTSTRAP, TOPIC
 
-PRICES = {"keyboard": 1999, "mouse": 799, "monitor": 8999}
+PRICES = {"keyboard": 49, "mouse": 19, "monitor": 199}  # USD
 USERS = ["aarav", "neha", "arjun", "priya"]
 
 app = Flask(__name__)
@@ -33,7 +33,7 @@ def place_order(item):
         "order_id": uuid.uuid4().hex[:6],
         "user": user,
         "item": item,
-        "amount_inr": PRICES[item],
+        "amount_usd": PRICES[item],
         "at": time.strftime("%H:%M:%S"),
     }
 
